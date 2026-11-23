@@ -4,7 +4,6 @@ Official Maintainer for Asteroids (@The-Clover-Project)<br>Enjoy making AOSP rom
 I am currently a member of 
 - [@The-Clover-Project](https://github.com/The-Clover-Project)
 
-- [@PixelOS-Asteroids](https://github.com/pixelos-asteroids/)
 
 - [@CloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids/)
 
