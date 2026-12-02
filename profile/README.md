@@ -31,12 +31,12 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-02 12:36 UTC`).  
-> **Total Commits:** `1,028` (`664` in organizations + `364` personal/private) • **Live Branch Commits Across Orgs:** `654` across `78` repositories in `6` organizations.
+> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-02 12:38 UTC`).  
+> **Total Commits:** `1,029` (`664` in organizations + `365` personal/private) • **Live Branch Commits Across Orgs:** `651` across `77` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
-| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `15` | `347` | `279` |
+| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `347` | `276` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
 | **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `6` | `31` | `99` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
@@ -46,7 +46,7 @@
 ### 🔍 Complete Repository-by-Repository Org Commit Breakdown
 
 <details>
-<summary><b>@TheCloverProject-Asteroids</b> — <code>347</code> contribution commits / <code>279</code> live unique commits across <b>15</b> repositories</summary>
+<summary><b>@TheCloverProject-Asteroids</b> — <code>347</code> contribution commits / <code>276</code> live unique commits across <b>14</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
@@ -64,7 +64,6 @@
 | [proprietary_vendor_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/proprietary_vendor_nothing_asteroids) | `4` | `2` | `16-qpr2` (2), `17-staging` (1) |
 | [packages_apps_ParanoidGlyph](https://github.com/TheCloverProject-Asteroids/packages_apps_ParanoidGlyph) | `1` | `1` | `17` (1) |
 | [TheCloverProject.com](https://github.com/TheCloverProject-Asteroids/TheCloverProject.com) | `0` | `1` | `main` (1) |
-| *(1 private repo)* 🔒 | `0` | `3` | `private` |
 
 </details>
 
