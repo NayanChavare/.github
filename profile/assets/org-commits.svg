@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="575" viewBox="0 0 900 575" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="575" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d14"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes growBar { from { transform: scaleX(0); opacity: 0.3; } to { transform: scaleX(1); opacity: 1; } }
+      @keyframes pulseLive { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: growBar 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .live { animation: pulseLive 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="573" rx="16" fill="url(#cardBg)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="28" y="35" class="sans" font-size="16" font-weight="700" fill="#f8fafc" letter-spacing="0.4">ORGANIZATION COMMITS &amp; ECOSYSTEM IMPACT</text>
+  <circle cx="718" cy="30" r="4" fill="#34d399" class="live"/>
+  <text x="728" y="34" class="mono" font-size="10.5" fill="#94a3b8">SYNCED 2026-12-02 12:36 UTC</text>
+
+  <g transform="translate(28, 52)">
+    <rect x="0" y="0" width="202" height="74" rx="12" fill="#0f1623" stroke="#1e293b"/>
+    <text x="16" y="23" class="mono" font-size="10" fill="#94a3b8">ALL COMMITS</text>
+    <text x="16" y="51" class="sans" font-size="25" font-weight="800" fill="#ffffff">1,028</text>
+    <text x="16" y="65" class="mono" font-size="9.5" fill="#64748b">1,008 public + 20 private</text>
+
+    <rect x="214" y="0" width="202" height="74" rx="12" fill="#0f1623" stroke="#ff2a4d" stroke-opacity="0.4"/>
+    <text x="230" y="23" class="mono" font-size="10" fill="#fda4af">ORG COMMITS (DEFAULT)</text>
+    <text x="230" y="51" class="sans" font-size="25" font-weight="800" fill="#ff4d6d">664</text>
+    <text x="230" y="65" class="mono" font-size="9.5" fill="#94a3b8">65% of all commits</text>
+
+    <rect x="428" y="0" width="202" height="74" rx="12" fill="#0f1623" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="444" y="23" class="mono" font-size="10" fill="#7dd3fc">ORG LIVE (ALL BRANCHES)</text>
+    <text x="444" y="51" class="sans" font-size="25" font-weight="800" fill="#38bdf8">654</text>
+    <text x="444" y="65" class="mono" font-size="9.5" fill="#94a3b8">Unique OIDs across branches</text>
+
+    <rect x="642" y="0" width="202" height="74" rx="12" fill="#0f1623" stroke="#34d399" stroke-opacity="0.4"/>
+    <text x="658" y="23" class="mono" font-size="10" fill="#6ee7b7">ORG REPOSITORIES</text>
+    <text x="658" y="51" class="sans" font-size="25" font-weight="800" fill="#34d399">78</text>
+    <text x="658" y="65" class="mono" font-size="9.5" fill="#94a3b8">Across 6 organizations</text>
+  </g>
+
+  <rect x="28" y="144" width="414" height="409" rx="12" fill="#0c121d" stroke="#1e293b"/>
+  <text x="44" y="172" class="sans" font-size="13.5" font-weight="700" fill="#e2e8f0">Commits by Organization</text>
+  <line x1="44" y1="184" x2="424" y2="184" stroke="#1e293b"/>
+  
+    <g transform="translate(44, 202)">
+      <circle cx="5" cy="7" r="4" fill="#ff2a4d"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">TheCloverProject-Asteroids</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ff2a4d">347</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">15 repos • 347 default / 279 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="334" height="6" rx="3" fill="#ff2a4d" class="bar" style="animation-delay: 0.00s;"/>
+    </g>
+    <g transform="translate(44, 246)">
+      <circle cx="5" cy="7" r="4" fill="#38bdf8"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Asteroids-AOSPA</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">244</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">49 repos • 244 default / 235 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="235" height="6" rx="3" fill="#38bdf8" class="bar" style="animation-delay: 0.08s;"/>
+    </g>
+    <g transform="translate(44, 290)">
+      <circle cx="5" cy="7" r="4" fill="#34d399"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">fruity-aospa</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#34d399">99</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">6 repos • 31 default / 99 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="95" height="6" rx="3" fill="#34d399" class="bar" style="animation-delay: 0.16s;"/>
+    </g>
+    <g transform="translate(44, 334)">
+      <circle cx="5" cy="7" r="4" fill="#a78bfa"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">TheCloverProject-Devices</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#a78bfa">27</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">3 repos • 27 default / 27 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="26" height="6" rx="3" fill="#a78bfa" class="bar" style="animation-delay: 0.24s;"/>
+    </g>
+    <g transform="translate(44, 378)">
+      <circle cx="5" cy="7" r="4" fill="#f59e0b"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">The-Clover-Project</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#f59e0b">9</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">4 repos • 8 default / 9 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="9" height="6" rx="3" fill="#f59e0b" class="bar" style="animation-delay: 0.32s;"/>
+    </g>
+    <g transform="translate(44, 422)">
+      <circle cx="5" cy="7" r="4" fill="#ec4899"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">Zenith-KRMU</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ec4899">7</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">1 repos • 7 default / 5 live</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="8" height="6" rx="3" fill="#ec4899" class="bar" style="animation-delay: 0.40s;"/>
+    </g>
+    <g transform="translate(44, 466)">
+      <circle cx="5" cy="7" r="4" fill="#64748b"/>
+      <text x="16" y="11" class="sans" font-size="12.5" font-weight="600" fill="#f1f5f9">NayanChavare (Personal)</text>
+      <text x="366" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#64748b">364</text>
+      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">15 repos • +20 private</text>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#161f2e"/>
+      <rect x="16" y="30" width="350" height="6" rx="3" fill="#64748b" class="bar" style="animation-delay: 0.48s;"/>
+    </g>
+
+  <rect x="458" y="144" width="414" height="409" rx="12" fill="#0c121d" stroke="#1e293b"/>
+  <text x="476" y="172" class="sans" font-size="13.5" font-weight="700" fill="#e2e8f0">Top Organization Repositories</text>
+  <line x1="476" y1="184" x2="854" y2="184" stroke="#1e293b"/>
+  
+    <g transform="translate(476, 202)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">Asteroids-AOSPA/android_device_nothing_…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">119</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 119 • Live: 112 (1 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#38bdf8" class="bar" style="animation-delay: 0.00s;"/>
+    </g>
+    <g transform="translate(476, 246)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">TheCloverProject-Asteroids/android_devi…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ff2a4d">117</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 117 • Live: 104 (6 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="370" height="6" rx="3" fill="#ff2a4d" class="bar" style="animation-delay: 0.08s;"/>
+    </g>
+    <g transform="translate(476, 290)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">TheCloverProject-Asteroids/android_hard…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ff2a4d">86</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 86 • Live: 32 (4 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="272" height="6" rx="3" fill="#ff2a4d" class="bar" style="animation-delay: 0.16s;"/>
+    </g>
+    <g transform="translate(476, 334)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">TheCloverProject-Asteroids/android_kern…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#ff2a4d">76</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 76 • Live: 58 (4 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="240" height="6" rx="3" fill="#ff2a4d" class="bar" style="animation-delay: 0.24s;"/>
+    </g>
+    <g transform="translate(476, 378)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">fruity-aospa/android_device_nothing_ast…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#34d399">43</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 0 • Live: 43 (5 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="136" height="6" rx="3" fill="#34d399" class="bar" style="animation-delay: 0.32s;"/>
+    </g>
+    <g transform="translate(476, 422)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">fruity-aospa/android_hardware_nothing</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#34d399">35</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 31 • Live: 35 (7 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="111" height="6" rx="3" fill="#34d399" class="bar" style="animation-delay: 0.40s;"/>
+    </g>
+    <g transform="translate(476, 466)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">Asteroids-AOSPA/proprietary_vendor_noth…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38bdf8">29</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 28 • Live: 29 (1 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="92" height="6" rx="3" fill="#38bdf8" class="bar" style="animation-delay: 0.48s;"/>
+    </g>
+    <g transform="translate(476, 510)">
+      <text x="0" y="11" class="mono" font-size="11.2" font-weight="600" fill="#e2e8f0">TheCloverProject-Devices/device_nothing…</text>
+      <text x="376" y="11" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#a78bfa">24</text>
+      <text x="0" y="25" class="mono" font-size="9.5" fill="#64748b">Default: 24 • Live: 24 (1 br)</text>
+      <rect x="0" y="30" width="376" height="6" rx="3" fill="#161f2e"/>
+      <rect x="0" y="30" width="76" height="6" rx="3" fill="#a78bfa" class="bar" style="animation-delay: 0.56s;"/>
+    </g>
+</svg>

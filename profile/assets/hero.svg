@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090c12"/>
+      <stop offset="55%" stop-color="#0e131d"/>
+      <stop offset="100%" stop-color="#12101a"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="accentSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff2a4d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff2a4d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff2a4d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff2a4d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" opacity="0.65"/>
+    </pattern>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.85); } }
+      @keyframes glyph1 { 0%, 100% { opacity: 0.25; } 25% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes glyph2 { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } 75% { opacity: 0.25; } }
+      @keyframes glyph3 { 0%, 100% { opacity: 1; } 45% { opacity: 0.25; } 80% { opacity: 0.9; } }
+      @keyframes floatRing { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 48; } }
+      @keyframes slideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .cursor { animation: blink 1.05s infinite; }
+      .live-dot { transform-origin: 48px 42px; animation: pulseDot 2s ease-in-out infinite; }
+      .g1 { animation: glyph1 2.8s ease-in-out infinite; }
+      .g2 { animation: glyph2 2.8s ease-in-out infinite 0.4s; }
+      .g3 { animation: glyph3 2.8s ease-in-out infinite 0.8s; }
+      .ring-dash { animation: floatRing 6s linear infinite; }
+      .hero-content { animation: slideIn 0.7s ease-out both; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="248" rx="16" fill="url(#bgGrad)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="248" rx="16" fill="url(#dotGrid)"/>
+
+  <circle cx="775" cy="115" r="130" fill="url(#redGlow)">
+    <animate attributeName="r" values="120;145;120" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="170" cy="60" r="110" fill="url(#cyanGlow)">
+    <animate attributeName="r" values="100;125;100" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="-200" y="1" width="240" height="2.2" rx="1" fill="url(#accentSweep)">
+    <animate attributeName="x" values="-240;900" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <g class="hero-content">
+    <rect x="34" y="28" width="420" height="28" rx="14" fill="#131924" stroke="#263142" stroke-width="1"/>
+    <circle cx="48" cy="42" r="4.5" fill="#ff2a4d" class="live-dot"/>
+    <text x="61" y="46" class="mono" font-size="11" fill="#e2e8f0" letter-spacing="0.8">OFFICIAL MAINTAINER • @THE-CLOVER-PROJECT • ASTEROIDS</text>
+
+    <text x="34" y="100" class="sans" font-size="35" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5">Nayan Yogesh Chavare</text>
+
+    <rect x="34" y="116" width="535" height="32" rx="8" fill="#0c111a" stroke="#1e293b"/>
+    <text x="48" y="136" class="mono" font-size="12.5" fill="#34d399">$</text>
+    <text x="62" y="136" class="mono" font-size="12.5" fill="#94a3b8">lunch clover_asteroids-userdebug &amp;&amp; mka bacon</text>
+    <rect x="388" y="125" width="7.5" height="14" rx="1" fill="#38bdf8" class="cursor"/>
+
+    <text x="34" y="172" class="sans" font-size="13.5" fill="#94a3b8">AOSP ROM &amp; Device Tree Maintainer • Linux Kernel (SM7635) • Kotlin &amp; Systems Dev</text>
+
+    <g transform="translate(34, 192)">
+      <rect x="0" y="0" width="136" height="30" rx="8" fill="#141923" stroke="#ff2a4d" stroke-opacity="0.45"/>
+      <text x="12" y="19" class="mono" font-size="11.5" font-weight="700" fill="#ff6b81">1,028</text>
+      <text x="58" y="19" class="sans" font-size="11" fill="#cbd5e1">Commits</text>
+
+      <rect x="146" y="0" width="152" height="30" rx="8" fill="#141923" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="158" y="19" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">664</text>
+      <text x="196" y="19" class="sans" font-size="11" fill="#cbd5e1">Org Commits</text>
+
+      <rect x="308" y="0" width="120" height="30" rx="8" fill="#141923" stroke="#34d399" stroke-opacity="0.45"/>
+      <text x="320" y="19" class="mono" font-size="11.5" font-weight="700" fill="#34d399">6</text>
+      <text x="338" y="19" class="sans" font-size="11" fill="#cbd5e1">GitHub Orgs</text>
+
+      <rect x="438" y="0" width="126" height="30" rx="8" fill="#141923" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="450" y="19" class="mono" font-size="11.5" font-weight="700" fill="#a78bfa">93</text>
+      <text x="476" y="19" class="sans" font-size="11" fill="#cbd5e1">Repos</text>
+    </g>
+  </g>
+
+  <g transform="translate(755, 118)">
+    <circle cx="0" cy="0" r="76" stroke="#1f2937" stroke-width="2" fill="none"/>
+    <circle cx="0" cy="0" r="76" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="36 20 12 20" stroke-linecap="round" fill="none" class="ring-dash" opacity="0.75"/>
+    <circle cx="0" cy="0" r="54" stroke="#273244" stroke-width="1.5" fill="#0b0f17"/>
+    <path d="M -34 -24 A 42 42 0 0 1 34 -24" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" fill="none" class="g1"/>
+    <path d="M 38 14 A 42 42 0 0 1 -6 41" stroke="#ff2a4d" stroke-width="5" stroke-linecap="round" fill="none" class="g2"/>
+    <path d="M -38 12 A 42 42 0 0 1 -36 -10" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" fill="none" class="g3"/>
+    <circle cx="0" cy="0" r="19" fill="#131a26" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="6" fill="#ff2a4d" class="g2"/>
+    <line x1="-18" y1="62" x2="18" y2="62" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" class="g1"/>
+    <text x="0" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">ASTEROIDS • SM7635</text>
+  </g>
+</svg>
