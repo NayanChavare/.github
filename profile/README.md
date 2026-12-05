@@ -31,22 +31,22 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-05 04:59 UTC`).  
-> **Total Commits:** `1,053` (`654` in organizations + `399` personal/private) • **Live Branch Commits Across Orgs:** `645` across `76` repositories in `6` organizations.
+> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-05 19:40 UTC`).  
+> **Total Commits:** `1,054` (`655` in organizations + `399` personal/private) • **Live Branch Commits Across Orgs:** `647` across `76` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
-| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `277` |
+| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `278` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
 | **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `5` | `20` | `92` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
-| **[@The-Clover-Project](https://github.com/The-Clover-Project)** | ROM Core & Official Updates | `4` | `8` | `9` |
+| **[@The-Clover-Project](https://github.com/The-Clover-Project)** | ROM Core & Official Updates | `4` | `9` | `10` |
 | **[@Zenith-KRMU](https://github.com/Zenith-KRMU)** | University Team Projects | `1` | `7` | `5` |
 
 ### 🔍 Complete Repository-by-Repository Org Commit Breakdown
 
 <details>
-<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>277</code> live unique commits across <b>14</b> repositories</summary>
+<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>278</code> live unique commits across <b>14</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
@@ -58,8 +58,8 @@
 | [android_kernel_nothing_sm7635](https://github.com/TheCloverProject-Asteroids/android_kernel_nothing_sm7635) | `0` | `17` | `17` (11), `6.6/17` (6), `16-qpr2` (2) |
 | [android_packages_apps_DolbyAtmos](https://github.com/TheCloverProject-Asteroids/android_packages_apps_DolbyAtmos) | `9` | `5` | `17` (5) |
 | [android_kernel_nothing_sm7635-devicetrees](https://github.com/TheCloverProject-Asteroids/android_kernel_nothing_sm7635-devicetrees) | `8` | `7` | `6.1/17` (4), `17` (4), `6.6/17` (3) |
+| [official_updates](https://github.com/TheCloverProject-Asteroids/official_updates) | `0` | `8` | `17` (7), `17-asteroids` (3), `16` (2) |
 | [vendor_nothing_camera](https://github.com/TheCloverProject-Asteroids/vendor_nothing_camera) | `7` | `3` | `17` (3), `standalone` (3) |
-| [official_updates](https://github.com/TheCloverProject-Asteroids/official_updates) | `0` | `7` | `17` (6), `17-asteroids` (3), `16` (2) |
 | [.github](https://github.com/TheCloverProject-Asteroids/.github) | `5` | `5` | `main` (5) |
 | [proprietary_vendor_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/proprietary_vendor_nothing_asteroids) | `4` | `2` | `16-qpr2` (2), `17-staging` (1) |
 | [packages_apps_ParanoidGlyph](https://github.com/TheCloverProject-Asteroids/packages_apps_ParanoidGlyph) | `1` | `1` | `17` (1) |
@@ -149,11 +149,11 @@
 </details>
 
 <details>
-<summary><b>@The-Clover-Project</b> — <code>8</code> contribution commits / <code>9</code> live unique commits across <b>4</b> repositories</summary>
+<summary><b>@The-Clover-Project</b> — <code>9</code> contribution commits / <code>10</code> live unique commits across <b>4</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
-| [official_updates](https://github.com/The-Clover-Project/official_updates) | `6` | `6` | `17` (6), `16` (2) |
+| [official_updates](https://github.com/The-Clover-Project/official_updates) | `7` | `7` | `17` (7), `16` (2) |
 | [TheCloverProject.com](https://github.com/The-Clover-Project/TheCloverProject.com) | `1` | `1` | `main` (1) |
 | [vendor_clover](https://github.com/The-Clover-Project/vendor_clover) | `1` | `1` | `17` (1) |
 | [packages_apps_Settings](https://github.com/The-Clover-Project/packages_apps_Settings) | `0` | `1` | `17` (1) |
