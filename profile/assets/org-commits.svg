@@ -18,7 +18,7 @@
 
   <text x="28" y="35" class="sans" font-size="16" font-weight="700" fill="#f8fafc" letter-spacing="0.4">ORGANIZATION COMMITS &amp; ECOSYSTEM IMPACT</text>
   <circle cx="718" cy="30" r="4" fill="#34d399" class="live"/>
-  <text x="728" y="34" class="mono" font-size="10.5" fill="#94a3b8">SYNCED 2026-12-05 19:40 UTC</text>
+  <text x="728" y="34" class="mono" font-size="10.5" fill="#94a3b8">SYNCED 2026-12-06 04:39 UTC</text>
 
   <g transform="translate(28, 52)">
     <rect x="0" y="0" width="202" height="74" rx="12" fill="#0f1623" stroke="#1e293b"/>
