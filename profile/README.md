@@ -31,14 +31,14 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-06 19:38 UTC`).  
-> **Total Commits:** `1,067` (`655` in organizations + `412` personal/private) • **Live Branch Commits Across Orgs:** `641` across `75` repositories in `6` organizations.
+> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-07 04:57 UTC`).  
+> **Total Commits:** `1,069` (`655` in organizations + `414` personal/private) • **Live Branch Commits Across Orgs:** `647` across `76` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
 | **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `278` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
-| **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `4` | `20` | `86` |
+| **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `5` | `20` | `92` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
 | **[@The-Clover-Project](https://github.com/The-Clover-Project)** | ROM Core & Official Updates | `4` | `9` | `10` |
 | **[@Zenith-KRMU](https://github.com/Zenith-KRMU)** | University Team Projects | `1` | `7` | `5` |
@@ -125,13 +125,14 @@
 </details>
 
 <details>
-<summary><b>@fruity-aospa</b> — <code>20</code> contribution commits / <code>86</code> live unique commits across <b>4</b> repositories</summary>
+<summary><b>@fruity-aospa</b> — <code>20</code> contribution commits / <code>92</code> live unique commits across <b>5</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
 | [android_device_nothing_asteroids](https://github.com/fruity-aospa/android_device_nothing_asteroids) | `0` | `43` | `seventeen` (32), `6.1/calcite` (5), `backup/pre-rebuild-20261031` (5), `fork-cleanup` (5), `lineage-24.0-backup` (1) |
 | [android_hardware_nothing](https://github.com/fruity-aospa/android_hardware_nothing) | `20` | `35` | `17` (21), `calcite-6.1` (20), `calcite-13000` (20), `asteroids` (19), `backup/pre-vibrator-squash-20261031` (19) +3 more |
 | [android_kernel_nothing_sm7635-modules](https://github.com/fruity-aospa/android_kernel_nothing_sm7635-modules) | `0` | `7` | `calcite-6.1` (7), `calcite-13000` (7), `17` (6), `asteroids` (6), `17-old` (1) |
+| [android_kernel_nothing_sm7635](https://github.com/fruity-aospa/android_kernel_nothing_sm7635) | `0` | `6` | `17` (6), `asteroids` (6), `asteroids-ksun-susfs` (6), `backup/pre-email-20261020` (6), `16-qpr2` (2) +1 more |
 | [android_kernel_nothing_sm7635-devicetrees](https://github.com/fruity-aospa/android_kernel_nothing_sm7635-devicetrees) | `0` | `1` | `17` (1), `asteroids` (1), `calcite-6.1` (1) |
 
 </details>

@@ -76,7 +76,7 @@
 
     <g transform="translate(34, 192)">
       <rect x="0" y="0" width="136" height="30" rx="8" fill="#141923" stroke="#ff2a4d" stroke-opacity="0.45"/>
-      <text x="12" y="19" class="mono" font-size="11.5" font-weight="700" fill="#ff6b81">1,067</text>
+      <text x="12" y="19" class="mono" font-size="11.5" font-weight="700" fill="#ff6b81">1,069</text>
       <text x="58" y="19" class="sans" font-size="11" fill="#cbd5e1">Commits</text>
 
       <rect x="146" y="0" width="152" height="30" rx="8" fill="#141923" stroke="#38bdf8" stroke-opacity="0.45"/>
@@ -88,7 +88,7 @@
       <text x="338" y="19" class="sans" font-size="11" fill="#cbd5e1">GitHub Orgs</text>
 
       <rect x="438" y="0" width="126" height="30" rx="8" fill="#141923" stroke="#a78bfa" stroke-opacity="0.45"/>
-      <text x="450" y="19" class="mono" font-size="11.5" font-weight="700" fill="#a78bfa">91</text>
+      <text x="450" y="19" class="mono" font-size="11.5" font-weight="700" fill="#a78bfa">92</text>
       <text x="476" y="19" class="sans" font-size="11" fill="#cbd5e1">Repos</text>
     </g>
   </g>
