@@ -31,12 +31,12 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-10 01:54 UTC`).  
-> **Total Commits:** `1,089` (`655` in organizations + `434` personal/private) • **Live Branch Commits Across Orgs:** `589` across `75` repositories in `6` organizations.
+> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-11 04:56 UTC`).  
+> **Total Commits:** `1,090` (`655` in organizations + `435` personal/private) • **Live Branch Commits Across Orgs:** `650` across `75` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
-| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `278` |
+| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `339` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
 | **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `4` | `20` | `34` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
@@ -46,11 +46,11 @@
 ### 🔍 Complete Repository-by-Repository Org Commit Breakdown
 
 <details>
-<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>278</code> live unique commits across <b>14</b> repositories</summary>
+<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>339</code> live unique commits across <b>14</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
-| [android_device_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/android_device_nothing_asteroids) | `118` | `105` | `seventeen` (82), `17` (80), `6.1/17` (66), `6.6/seventeen` (66), `6.6/17` (63) +1 more |
+| [android_device_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/android_device_nothing_asteroids) | `118` | `166` | `seventeen-backup` (82), `17` (80), `seventeen` (69), `6.6/seventeen` (66), `6.6/17` (63) +1 more |
 | [android_hardware_nothing](https://github.com/TheCloverProject-Asteroids/android_hardware_nothing) | `86` | `32` | `17` (29), `17-staging` (8), `16-qpr2` (2), `17-new` (1) |
 | [android_kernel_nothing_sm7635-modules](https://github.com/TheCloverProject-Asteroids/android_kernel_nothing_sm7635-modules) | `76` | `58` | `17` (35), `6.1/17` (14), `6.6/17` (9), `17-old` (1) |
 | [hardware_dolby](https://github.com/TheCloverProject-Asteroids/hardware_dolby) | `19` | `15` | `17` (14), `17-old` (1), `dolby` (1) |
