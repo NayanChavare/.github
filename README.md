@@ -30,8 +30,8 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced via GitHub GraphQL multi-branch scan (`2026-12-14 13:31 UTC`).  
-> **Total Commits:** `1,096` (`655` in organizations + `441` personal/private) · **Live All-Branch Org Commits:** `649` across `75` repositories in `6` organizations.
+> Auto-synced via GitHub GraphQL multi-branch scan (`2026-12-14 13:41 UTC`).  
+> **Total Commits:** `1,096` (`655` in organizations + `441` personal/private) · **Live All-Branch Org Commits:** `652` across `76` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
@@ -184,9 +184,8 @@
 | :--- | :--- | :--- |
 | **[TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Clover Project & PixelOS device, kernel (`6.1`/`6.6`), vendor, camera, and Dolby trees for Nothing Phone (3a) / (3a) Pro | `C` `C++` `Kotlin` `Shell` |
 | **[Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA `calcite`) bringup, Qualcomm HALs, devicetrees, and vendor integration for `SM7635` | `C` `C++` `Makefile` `DTS` |
-| **[BitChord](https://github.com/NayanChavare/BitChord)** | Modern YouTube Music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
-| **[PrismTube](https://github.com/NayanChavare/PrismTube)** | Aesthetic YouTube & Music client with frosted-glass UI, ad-free playback, PiP, and background audio | `Kotlin` `Android` |
-| **[crave_aosp_builder](https://github.com/NayanChavare/crave_aosp_builder)** | Automated AOSP ROM builds via GitHub Actions with automatic GitHub Release + OTA publishing | `Shell` `GitHub Actions` |
+| **[PrismTube-Music](https://github.com/NayanChavare/PrismTube-Music)** | Modern YouTube Music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
+| **[PrismTube](https://github.com/NayanChavare/PrismTube)** | Aesthetic YouTube & Music client with frosted-glass UI, ad-free playback, PiP, and background playback | `Kotlin` `Android` |
 
 ---
 

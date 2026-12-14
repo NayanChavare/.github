@@ -782,9 +782,9 @@ def render_about_bento_svg() -> str:
     <circle cx="20" cy="24" r="4.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="28" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Apps, Cloud &amp; Automation</text>
-    <text x="16" y="52" class="sans" font-size="11.5" fill="#cbd5e1">PrismTube &amp; BitChord Media Clients</text>
-    <text x="16" y="70" class="sans" font-size="11.5" fill="#94a3b8">crave_aosp_builder CI + OTA Releases</text>
+    <text x="32" y="28" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Apps, Cloud &amp; Tooling</text>
+    <text x="16" y="52" class="sans" font-size="11.5" fill="#cbd5e1">PrismTube &amp; PrismTube-Music Apps</text>
+    <text x="16" y="70" class="sans" font-size="11.5" fill="#94a3b8">Frosted-Glass UI, PiP &amp; Media Playback</text>
     <text x="16" y="88" class="sans" font-size="11.5" fill="#94a3b8">Python Tooling, AWS &amp; Azure Cloud</text>
     <g transform="translate(16, 105)">
       <rect x="0" y="0" width="54" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
@@ -1389,9 +1389,8 @@ def build_readme(ledger_md: str) -> str:
 | :--- | :--- | :--- |
 | **[TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Clover Project & PixelOS device, kernel (`6.1`/`6.6`), vendor, camera, and Dolby trees for Nothing Phone (3a) / (3a) Pro | `C` `C++` `Kotlin` `Shell` |
 | **[Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA `calcite`) bringup, Qualcomm HALs, devicetrees, and vendor integration for `SM7635` | `C` `C++` `Makefile` `DTS` |
-| **[BitChord](https://github.com/NayanChavare/BitChord)** | Modern YouTube Music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
-| **[PrismTube](https://github.com/NayanChavare/PrismTube)** | Aesthetic YouTube & Music client with frosted-glass UI, ad-free playback, PiP, and background audio | `Kotlin` `Android` |
-| **[crave_aosp_builder](https://github.com/NayanChavare/crave_aosp_builder)** | Automated AOSP ROM builds via GitHub Actions with automatic GitHub Release + OTA publishing | `Shell` `GitHub Actions` |
+| **[PrismTube-Music](https://github.com/NayanChavare/PrismTube-Music)** | Modern YouTube Music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
+| **[PrismTube](https://github.com/NayanChavare/PrismTube)** | Aesthetic YouTube & Music client with frosted-glass UI, ad-free playback, PiP, and background playback | `Kotlin` `Android` |
 
 ---
 
