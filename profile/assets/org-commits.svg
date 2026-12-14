@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="703" viewBox="0 0 900 703" fill="none">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="590" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="703" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#080c13"/>
       <stop offset="100%" stop-color="#0e1420"/>
     </linearGradient>
@@ -15,13 +15,13 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="588" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="701" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
 
   <text x="28" y="35" class="sans" font-size="16" font-weight="700" fill="#f8fafc" letter-spacing="0.4">ORGANIZATION COMMITS &amp; ECOSYSTEM IMPACT</text>
   <circle cx="688" cy="30" r="4" fill="#34d399">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="872" y="34" text-anchor="end" class="mono" font-size="10.2" fill="#94a3b8">SYNCED 2026-12-14 13:43 UTC</text>
+  <text x="872" y="34" text-anchor="end" class="mono" font-size="10.2" fill="#94a3b8">SYNCED 2026-12-14 13:54 UTC</text>
 
   <g transform="translate(28, 52)">
     <rect x="0" y="0" width="202" height="76" rx="12" fill="#0d1421" stroke="#1f2d42"/>
@@ -39,203 +39,275 @@
     <rect x="428" y="0" width="202" height="76" rx="12" fill="#0d1421" stroke="#1f2d42"/>
     <rect x="428" y="0" width="202" height="3" rx="1.5" fill="#38bdf8"/>
     <text x="444" y="25" class="mono" font-size="10" fill="#7dd3fc">ORG LIVE (ALL BRANCHES)</text>
-    <text x="444" y="53" class="sans" font-size="25" font-weight="800" fill="#38bdf8">649</text>
+    <text x="444" y="53" class="sans" font-size="25" font-weight="800" fill="#38bdf8">759</text>
     <text x="444" y="67" class="mono" font-size="9.5" fill="#94a3b8">Unique OIDs across branches</text>
 
     <rect x="642" y="0" width="202" height="76" rx="12" fill="#0d1421" stroke="#1f2d42"/>
     <rect x="642" y="0" width="202" height="3" rx="1.5" fill="#34d399"/>
     <text x="658" y="25" class="mono" font-size="10" fill="#6ee7b7">ORG REPOSITORIES</text>
-    <text x="658" y="53" class="sans" font-size="25" font-weight="800" fill="#34d399">75</text>
-    <text x="658" y="67" class="mono" font-size="9.5" fill="#94a3b8">Across 6 organizations</text>
+    <text x="658" y="53" class="sans" font-size="25" font-weight="800" fill="#34d399">90</text>
+    <text x="658" y="67" class="mono" font-size="9.5" fill="#94a3b8">Across 10 organizations</text>
   </g>
 
-  <rect x="28" y="144" width="410" height="424" rx="12" fill="#0c121e" stroke="#1e293b"/>
+  <rect x="28" y="144" width="410" height="537" rx="12" fill="#0c121e" stroke="#1e293b"/>
   <text x="42" y="172" class="sans" font-size="13.5" font-weight="700" fill="#e2e8f0">Commits by Organization</text>
   <line x1="42" y1="184" x2="424" y2="184" stroke="#1e293b"/>
   
-    <g transform="translate(42, 204)">
+    <g transform="translate(42, 202)">
       <circle cx="5" cy="7" r="4" fill="#ff2a4d"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">TheCloverProject-Asteroids</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff2a4d">348</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">14 repos · 348 default · 338 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar0"><rect x="16" y="31" width="280" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="280" height="7" rx="3.5" fill="#ff2a4d" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar0)">
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">TheCloverProject-Asteroids</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ff2a4d">348</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">15 repos · 348 default · 341 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar0"><rect x="16" y="30" width="280" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="280" height="6.5" rx="3.2" fill="#ff2a4d" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar0)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="0.00s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 249)">
+    <g transform="translate(42, 245)">
       <circle cx="5" cy="7" r="4" fill="#38bdf8"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Asteroids-AOSPA</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8">244</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">49 repos · 244 default · 235 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar1"><rect x="16" y="31" width="197" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="197" height="7" rx="3.5" fill="#38bdf8" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar1)">
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">Asteroids-AOSPA</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#38bdf8">244</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">49 repos · 244 default · 235 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar1"><rect x="16" y="30" width="197" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="197" height="6.5" rx="3.2" fill="#38bdf8" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar1)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="0.25s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 294)">
-      <circle cx="5" cy="7" r="4" fill="#34d399"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">fruity-aospa</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#34d399">34</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">4 repos · 20 default · 34 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar2"><rect x="16" y="31" width="27" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="27" height="7" rx="3.5" fill="#34d399" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar2)">
+    <g transform="translate(42, 288)">
+      <circle cx="5" cy="7" r="4" fill="#fb7185"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">pixelos-asteroids</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#fb7185">99</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">10 repos · 0 default · 99 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar2"><rect x="16" y="30" width="80" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="80" height="6.5" rx="3.2" fill="#fb7185" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar2)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="0.50s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 339)">
-      <circle cx="5" cy="7" r="4" fill="#a78bfa"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">TheCloverProject-Devices</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#a78bfa">27</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">3 repos · 27 default · 27 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar3"><rect x="16" y="31" width="22" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="22" height="7" rx="3.5" fill="#a78bfa" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar3)">
+    <g transform="translate(42, 331)">
+      <circle cx="5" cy="7" r="4" fill="#34d399"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">fruity-aospa</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#34d399">34</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">4 repos · 20 default · 34 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar3"><rect x="16" y="30" width="27" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="27" height="6.5" rx="3.2" fill="#34d399" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar3)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="0.75s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 384)">
-      <circle cx="5" cy="7" r="4" fill="#f59e0b"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">The-Clover-Project</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f59e0b">10</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">4 repos · 9 default · 10 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar4"><rect x="16" y="31" width="14" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="14" height="7" rx="3.5" fill="#f59e0b" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar4)">
+    <g transform="translate(42, 374)">
+      <circle cx="5" cy="7" r="4" fill="#a78bfa"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">TheCloverProject-Devices</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#a78bfa">27</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">3 repos · 27 default · 27 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar4"><rect x="16" y="30" width="22" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="22" height="6.5" rx="3.2" fill="#a78bfa" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar4)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="1.00s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 429)">
-      <circle cx="5" cy="7" r="4" fill="#ec4899"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">Zenith-KRMU</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ec4899">7</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">1 repos · 7 default · 5 live</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar5"><rect x="16" y="31" width="14" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="14" height="7" rx="3.5" fill="#ec4899" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar5)">
+    <g transform="translate(42, 417)">
+      <circle cx="5" cy="7" r="4" fill="#f59e0b"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">The-Clover-Project</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#f59e0b">10</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">4 repos · 9 default · 10 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar5"><rect x="16" y="30" width="14" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="14" height="6.5" rx="3.2" fill="#f59e0b" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar5)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="1.25s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(42, 474)">
-      <circle cx="5" cy="7" r="4" fill="#94a3b8"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">NayanChavare (Personal)</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#94a3b8">442</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">16 repos · +20 private</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="lbar6"><rect x="16" y="31" width="356" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#94a3b8" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#lbar6)">
+    <g transform="translate(42, 460)">
+      <circle cx="5" cy="7" r="4" fill="#ec4899"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">Zenith-KRMU</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ec4899">7</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">1 repos · 7 default · 5 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar6"><rect x="16" y="30" width="14" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="14" height="6.5" rx="3.2" fill="#ec4899" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar6)">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="1.50s" repeatCount="indefinite"/>
       </rect>
     </g>
+    <g transform="translate(42, 503)">
+      <circle cx="5" cy="7" r="4" fill="#22d3ee"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">danascape-projects</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#22d3ee">6</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">2 repos · 0 default · 6 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar7"><rect x="16" y="30" width="14" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="14" height="6.5" rx="3.2" fill="#22d3ee" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar7)">
+        <animate attributeName="x" values="-60;380" dur="3.6s" begin="1.75s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(42, 546)">
+      <circle cx="5" cy="7" r="4" fill="#167c80"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">LineageOS</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#167c80">1</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">1 repos · 0 default · 1 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar8"><rect x="16" y="30" width="14" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="14" height="6.5" rx="3.2" fill="#167c80" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar8)">
+        <animate attributeName="x" values="-60;380" dur="3.6s" begin="2.00s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(42, 589)">
+      <circle cx="5" cy="7" r="4" fill="#818cf8"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">nothing-sm7635-devs</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#818cf8">1</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">1 repos · 0 default · 1 live</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar9"><rect x="16" y="30" width="14" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="14" height="6.5" rx="3.2" fill="#818cf8" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar9)">
+        <animate attributeName="x" values="-60;380" dur="3.6s" begin="2.25s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(42, 632)">
+      <circle cx="5" cy="7" r="4" fill="#94a3b8"/>
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">NayanChavare (Personal)</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#94a3b8">442</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">16 repos · +20 private</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="lbar10"><rect x="16" y="30" width="356" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#94a3b8" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#lbar10)">
+        <animate attributeName="x" values="-60;380" dur="3.6s" begin="2.50s" repeatCount="indefinite"/>
+      </rect>
+    </g>
 
-  <rect x="454" y="144" width="418" height="424" rx="12" fill="#0c121e" stroke="#1e293b"/>
+  <rect x="454" y="144" width="418" height="537" rx="12" fill="#0c121e" stroke="#1e293b"/>
   <text x="472" y="172" class="sans" font-size="13.5" font-weight="700" fill="#e2e8f0">Top Organization Repositories</text>
   <line x1="472" y1="184" x2="856" y2="184" stroke="#1e293b"/>
   
-    <g transform="translate(472, 204)">
+    <g transform="translate(472, 202)">
       <circle cx="5" cy="7" r="3.5" fill="#ff2a4d"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_device_nothing_asteroids</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff2a4d">165</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Clover-Asteroids · 118 default · 165 live (6 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar0"><rect x="0" y="31" width="384" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#ff2a4d" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar0)">
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ff2a4d">165</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Clover-Asteroids · 118 default · 165 live (6 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar0"><rect x="0" y="30" width="384" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#ff2a4d" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar0)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="0.00s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 249)">
+    <g transform="translate(472, 245)">
       <circle cx="5" cy="7" r="3.5" fill="#38bdf8"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_device_nothing_asteroids</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8">119</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Asteroids-AOSPA · 119 default · 112 live (1 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar1"><rect x="0" y="31" width="277" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="277" height="7" rx="3.5" fill="#38bdf8" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar1)">
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#38bdf8">119</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Asteroids-AOSPA · 119 default · 112 live (1 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar1"><rect x="0" y="30" width="277" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="277" height="6.5" rx="3.2" fill="#38bdf8" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar1)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="0.25s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 294)">
+    <g transform="translate(472, 288)">
       <circle cx="5" cy="7" r="3.5" fill="#ff2a4d"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_hardware_nothing</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff2a4d">86</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Clover-Asteroids · 86 default · 32 live (4 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar2"><rect x="0" y="31" width="200" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="200" height="7" rx="3.5" fill="#ff2a4d" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar2)">
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ff2a4d">86</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Clover-Asteroids · 86 default · 32 live (4 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar2"><rect x="0" y="30" width="200" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="200" height="6.5" rx="3.2" fill="#ff2a4d" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar2)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="0.50s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 339)">
+    <g transform="translate(472, 331)">
       <circle cx="5" cy="7" r="3.5" fill="#ff2a4d"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_kernel_nothing_sm7635-modul…</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#ff2a4d">76</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Clover-Asteroids · 76 default · 58 live (4 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar3"><rect x="0" y="31" width="177" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="177" height="7" rx="3.5" fill="#ff2a4d" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar3)">
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ff2a4d">76</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Clover-Asteroids · 76 default · 58 live (4 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar3"><rect x="0" y="30" width="177" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="177" height="6.5" rx="3.2" fill="#ff2a4d" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar3)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="0.75s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 384)">
-      <circle cx="5" cy="7" r="3.5" fill="#38bdf8"/>
-      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">proprietary_vendor_nothing_asteroids</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8">29</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Asteroids-AOSPA · 28 default · 29 live (1 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar4"><rect x="0" y="31" width="67" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="67" height="7" rx="3.5" fill="#38bdf8" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar4)">
+    <g transform="translate(472, 374)">
+      <circle cx="5" cy="7" r="3.5" fill="#fb7185"/>
+      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_device_nothing_asteroids</text>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#fb7185">50</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@pixelos-asteroids · 0 default · 50 live (4 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar4"><rect x="0" y="30" width="116" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="116" height="6.5" rx="3.2" fill="#fb7185" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar4)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="1.00s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 429)">
-      <circle cx="5" cy="7" r="3.5" fill="#a78bfa"/>
-      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">device_nothing_asteroids</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#a78bfa">24</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Clover-Devices · 24 default · 24 live (1 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar5"><rect x="0" y="31" width="56" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="56" height="7" rx="3.5" fill="#a78bfa" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar5)">
+    <g transform="translate(472, 417)">
+      <circle cx="5" cy="7" r="3.5" fill="#38bdf8"/>
+      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">proprietary_vendor_nothing_asteroids</text>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#38bdf8">29</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Asteroids-AOSPA · 28 default · 29 live (1 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar5"><rect x="0" y="30" width="67" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="67" height="6.5" rx="3.2" fill="#38bdf8" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar5)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="1.25s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 474)">
-      <circle cx="5" cy="7" r="3.5" fill="#38bdf8"/>
-      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_hardware_nothing</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8">22</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@Asteroids-AOSPA · 22 default · 22 live (1 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar6"><rect x="0" y="31" width="51" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="51" height="7" rx="3.5" fill="#38bdf8" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar6)">
+    <g transform="translate(472, 460)">
+      <circle cx="5" cy="7" r="3.5" fill="#a78bfa"/>
+      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">device_nothing_asteroids</text>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#a78bfa">24</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Clover-Devices · 24 default · 24 live (1 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar6"><rect x="0" y="30" width="56" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="56" height="6.5" rx="3.2" fill="#a78bfa" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar6)">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="1.50s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <g transform="translate(472, 519)">
+    <g transform="translate(472, 503)">
+      <circle cx="5" cy="7" r="3.5" fill="#38bdf8"/>
+      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_hardware_nothing</text>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#38bdf8">22</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Asteroids-AOSPA · 22 default · 22 live (1 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar7"><rect x="0" y="30" width="51" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="51" height="6.5" rx="3.2" fill="#38bdf8" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar7)">
+        <animate attributeName="x" values="-70;390" dur="3.6s" begin="1.75s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(472, 546)">
       <circle cx="5" cy="7" r="3.5" fill="#34d399"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">android_hardware_nothing</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#34d399">20</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">@fruity-aospa · 20 default · 20 live (1 br)</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="rbar7"><rect x="0" y="31" width="47" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="47" height="7" rx="3.5" fill="#34d399" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#rbar7)">
-        <animate attributeName="x" values="-70;390" dur="3.6s" begin="1.75s" repeatCount="indefinite"/>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#34d399">20</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@fruity-aospa · 20 default · 20 live (1 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar8"><rect x="0" y="30" width="47" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="47" height="6.5" rx="3.2" fill="#34d399" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar8)">
+        <animate attributeName="x" values="-70;390" dur="3.6s" begin="2.00s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g transform="translate(472, 589)">
+      <circle cx="5" cy="7" r="3.5" fill="#ff2a4d"/>
+      <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">hardware_dolby</text>
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="#ff2a4d">19</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">@Clover-Asteroids · 19 default · 15 live (3 br)</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="rbar9"><rect x="0" y="30" width="44" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="44" height="6.5" rx="3.2" fill="#ff2a4d" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#rbar9)">
+        <animate attributeName="x" values="-70;390" dur="3.6s" begin="2.25s" repeatCount="indefinite"/>
       </rect>
     </g>
 </svg>

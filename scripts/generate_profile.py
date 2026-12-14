@@ -40,6 +40,11 @@ ORG_META = {
         "short": "Asteroids-AOSPA",
         "color": "#38bdf8",
     },
+    "pixelos-asteroids": {
+        "role": "PixelOS Device, Kernel & Vendor Trees",
+        "short": "pixelos-asteroids",
+        "color": "#fb7185",
+    },
     "fruity-aospa": {
         "role": "Shared HAL & Device Engineering",
         "short": "fruity-aospa",
@@ -60,6 +65,37 @@ ORG_META = {
         "short": "Zenith-KRMU",
         "color": "#ec4899",
     },
+    "danascape-projects": {
+        "role": "SM7635 Kernel & Devicetree Contributions",
+        "short": "danascape-projects",
+        "color": "#22d3ee",
+    },
+    "LineageOS": {
+        "role": "Upstream AOSP Settings Contribution (lineage-24.0)",
+        "short": "LineageOS",
+        "color": "#167c80",
+    },
+    "nothing-sm7635-devs": {
+        "role": "SM7635 Kernel Devicetree",
+        "short": "sm7635-devs",
+        "color": "#818cf8",
+    },
+}
+# Large orgs where we only scan specific contributed repos/branches instead of enumerating all org repos
+SELECTIVE_ORG_REPOS = {
+    "LineageOS/android_packages_apps_Settings": ["lineage-24.0", "lineage-23.2", "lineage-23.1", "lineage-23.0"],
+    "danascape-projects/android_kernel_nothing_sm7635-modules": None,
+    "danascape-projects/android_kernel_nothing_sm7635-devicetrees": None,
+    "nothing-sm7635-devs/android_kernel_nothing_sm7635-devicetrees": None,
+}
+SCAN_ALL_ORG_REPOS = {
+    "TheCloverProject-Asteroids",
+    "Asteroids-AOSPA",
+    "pixelos-asteroids",
+    "fruity-aospa",
+    "TheCloverProject-Devices",
+    "The-Clover-Project",
+    "Zenith-KRMU",
 }
 DEFAULT_COLORS = ["#38bdf8", "#34d399", "#a78bfa", "#f59e0b", "#ec4899", "#22d3ee"]
 WEEKDAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
@@ -184,6 +220,95 @@ def _collect_repo_refs(
             page_info = pdata["pageInfo"]
 
     return nwo, max(len(seen_oids), max_single_branch), by_branch
+
+
+def fetch_selective_repo_commits(
+    client: GitHubClient, repo_branches: dict[str, list[str] | None], user_id: str, since_iso: str
+) -> dict[str, tuple[int, dict[str, int], dict]]:
+    """Query specific external repos (e.g. LineageOS/android_packages_apps_Settings lineage-24.0)."""
+    results: dict[str, tuple[int, dict[str, int], dict]] = {}
+    for nwo, branches in repo_branches.items():
+        owner, name = nwo.split("/", 1)
+        if branches is None:
+            q = f"""
+            query {{
+              repository(owner: "{owner}", name: "{name}") {{
+                nameWithOwner name url isPrivate description
+                primaryLanguage {{ name }}
+                owner {{ login }}
+                refs(refPrefix: "refs/heads/", first: 40) {{
+                  nodes {{
+                    name
+                    target {{
+                      ... on Commit {{
+                        history(first: 100, since: "{since_iso}", author: {{ id: "{user_id}" }}) {{
+                          totalCount
+                          pageInfo {{ hasNextPage endCursor }}
+                          nodes {{ oid }}
+                        }}
+                      }}
+                    }}
+                  }}
+                }}
+              }}
+            }}
+            """
+            try:
+                rdata = client.graphql(q).get("repository")
+            except Exception:
+                rdata = None
+            if rdata:
+                res = _collect_repo_refs(client, nwo, rdata, user_id, since_iso)
+                if res and res[1] > 0:
+                    results[nwo] = (res[1], res[2], rdata)
+        else:
+            ref_blocks = "\n".join(
+                f'''
+                b{idx}: ref(qualifiedName: "refs/heads/{br}") {{
+                  name
+                  target {{
+                    ... on Commit {{
+                      history(first: 100, since: "{since_iso}", author: {{ id: "{user_id}" }}) {{
+                        totalCount
+                        nodes {{ oid }}
+                      }}
+                    }}
+                  }}
+                }}
+                '''
+                for idx, br in enumerate(branches)
+            )
+            q = f"""
+            query {{
+              repository(owner: "{owner}", name: "{name}") {{
+                nameWithOwner name url isPrivate description
+                primaryLanguage {{ name }}
+                owner {{ login }}
+                {ref_blocks}
+              }}
+            }}
+            """
+            try:
+                rdata = client.graphql(q).get("repository")
+            except Exception:
+                rdata = None
+            if not rdata:
+                continue
+            seen_oids: set[str] = set()
+            by_br: dict[str, int] = {}
+            for idx in range(len(branches)):
+                ref = rdata.get(f"b{idx}")
+                if not ref:
+                    continue
+                hist = (ref.get("target") or {}).get("history")
+                if not hist or hist["totalCount"] == 0:
+                    continue
+                by_br[ref["name"]] = hist["totalCount"]
+                for nd in hist["nodes"]:
+                    seen_oids.add(nd["oid"])
+            if seen_oids:
+                results[nwo] = (len(seen_oids), by_br, rdata)
+    return results
 
 
 def fetch_branch_commits_batch(
@@ -385,19 +510,26 @@ def collect_data(client: GitHubClient) -> dict:
                     lang_colors[pl["name"]] = pl.get("color") or "#38bdf8"
 
     discovered_meta: dict[str, dict] = {}
+    scan_orgs = sorted(SCAN_ALL_ORG_REPOS)
     with ThreadPoolExecutor(max_workers=6) as pool:
-        org_lists = list(pool.map(lambda o: fetch_org_repo_list(client, o), ORG_META.keys()))
-    for org, rlist in zip(ORG_META.keys(), org_lists):
+        org_lists = list(pool.map(lambda o: fetch_org_repo_list(client, o), scan_orgs))
+    for org, rlist in zip(scan_orgs, org_lists):
         for r in rlist:
             nwo = r["nameWithOwner"]
-            if org in ("TheCloverProject-Asteroids", "Asteroids-AOSPA", "Zenith-KRMU") or (
+            if org in ("TheCloverProject-Asteroids", "Asteroids-AOSPA", "pixelos-asteroids", "Zenith-KRMU") or (
                 (r.get("pushedAt") or "") >= "2025-01-01"
             ):
                 discovered_meta[nwo] = r
 
-    candidate_names = sorted(set(repos_map.keys()) | set(discovered_meta.keys()))
+    candidate_names = sorted((set(repos_map.keys()) | set(discovered_meta.keys())) - set(SELECTIVE_ORG_REPOS.keys()))
     since_iso = f"{years[0]}-01-01T00:00:00Z" if years else "2024-01-01T00:00:00Z"
     branch_stats = fetch_branch_commits_batch(client, candidate_names, user_id, since_iso)
+    selective_stats = fetch_selective_repo_commits(client, SELECTIVE_ORG_REPOS, user_id, since_iso)
+
+    for nwo, (uniq_cnt, by_br, rmeta) in selective_stats.items():
+        branch_stats[nwo] = (uniq_cnt, by_br)
+        if nwo not in discovered_meta:
+            discovered_meta[nwo] = rmeta
 
     for nwo, (uniq_cnt, by_br) in branch_stats.items():
         if nwo not in repos_map:
@@ -953,7 +1085,7 @@ def render_wrapped_svg(stats: dict) -> str:
 
 def render_org_commits_svg(stats: dict) -> str:
     orgs = stats["orgs"]
-    top_repos = [r for r in stats["all_org_repos"] if not r["is_private"]][:8]
+    top_repos = [r for r in stats["all_org_repos"] if not r["is_private"]][:10]
     total_commits = stats["total_commits"]
     org_gql = stats["org_gql_total"]
     org_live = stats["org_live_total"]
@@ -984,24 +1116,25 @@ def render_org_commits_svg(stats: dict) -> str:
     max_org_val = max((r["val"] for r in org_rows), default=1)
     max_repo_val = max((r["effective_commits"] for r in top_repos), default=1)
 
-    height = max(565, 206 + max(len(org_rows), len(top_repos)) * 45 + 24)
+    row_step = 43
+    height = max(620, 206 + max(len(org_rows), len(top_repos)) * row_step + 24)
 
     left_svg = []
     for i, row in enumerate(org_rows):
-        y = 204 + i * 45
+        y = 202 + i * row_step
         bar_w = max(14, round((row["val"] / max_org_val) * 356))
         clip_id = f"lbar{i}"
         left_svg.append(
             f"""
     <g transform="translate(42, {y})">
       <circle cx="5" cy="7" r="4" fill="{row['color']}"/>
-      <text x="16" y="11" class="sans" font-size="12.5" font-weight="700" fill="#f1f5f9">{esc(trunc(row['label'], 27))}</text>
-      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="{row['color']}">{row['val']:,}</text>
-      <text x="16" y="25" class="mono" font-size="9.5" fill="#64748b">{esc(row['sub'])}</text>
-      <rect x="16" y="31" width="356" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="{clip_id}"><rect x="16" y="31" width="{min(bar_w, 356)}" height="7" rx="3.5"/></clipPath>
-      <rect x="16" y="31" width="{min(bar_w, 356)}" height="7" rx="3.5" fill="{row['color']}" opacity="0.92"/>
-      <rect x="-60" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#{clip_id})">
+      <text x="16" y="11" class="sans" font-size="12.2" font-weight="700" fill="#f1f5f9">{esc(trunc(row['label'], 27))}</text>
+      <text x="372" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="{row['color']}">{row['val']:,}</text>
+      <text x="16" y="24" class="mono" font-size="9.3" fill="#64748b">{esc(row['sub'])}</text>
+      <rect x="16" y="30" width="356" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="{clip_id}"><rect x="16" y="30" width="{min(bar_w, 356)}" height="6.5" rx="3.2"/></clipPath>
+      <rect x="16" y="30" width="{min(bar_w, 356)}" height="6.5" rx="3.2" fill="{row['color']}" opacity="0.92"/>
+      <rect x="-60" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#{clip_id})">
         <animate attributeName="x" values="-60;380" dur="3.6s" begin="{i * 0.25:.2f}s" repeatCount="indefinite"/>
       </rect>
     </g>"""
@@ -1009,7 +1142,7 @@ def render_org_commits_svg(stats: dict) -> str:
 
     right_svg = []
     for i, repo in enumerate(top_repos):
-        y = 204 + i * 45
+        y = 202 + i * row_step
         org_color = ORG_META.get(repo["owner"], {}).get("color", "#38bdf8")
         org_short = ORG_META.get(repo["owner"], {}).get("short", repo["owner"])
         val = repo["effective_commits"]
@@ -1024,12 +1157,12 @@ def render_org_commits_svg(stats: dict) -> str:
     <g transform="translate(472, {y})">
       <circle cx="5" cy="7" r="3.5" fill="{org_color}"/>
       <text x="15" y="11" class="mono" font-size="11.2" font-weight="600" fill="#f1f5f9">{esc(trunc(repo['name'], 36))}</text>
-      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="{org_color}">{val:,}</text>
-      <text x="15" y="25" class="mono" font-size="9.5" fill="#64748b">{esc(trunc(sub, 58))}</text>
-      <rect x="0" y="31" width="384" height="7" rx="3.5" fill="#151e2e"/>
-      <clipPath id="{clip_id}"><rect x="0" y="31" width="{min(bar_w, 384)}" height="7" rx="3.5"/></clipPath>
-      <rect x="0" y="31" width="{min(bar_w, 384)}" height="7" rx="3.5" fill="{org_color}" opacity="0.92"/>
-      <rect x="-70" y="31" width="70" height="7" fill="url(#shimmer)" clip-path="url(#{clip_id})">
+      <text x="384" y="11" text-anchor="end" class="mono" font-size="12.2" font-weight="700" fill="{org_color}">{val:,}</text>
+      <text x="15" y="24" class="mono" font-size="9.3" fill="#64748b">{esc(trunc(sub, 58))}</text>
+      <rect x="0" y="30" width="384" height="6.5" rx="3.2" fill="#151e2e"/>
+      <clipPath id="{clip_id}"><rect x="0" y="30" width="{min(bar_w, 384)}" height="6.5" rx="3.2"/></clipPath>
+      <rect x="0" y="30" width="{min(bar_w, 384)}" height="6.5" rx="3.2" fill="{org_color}" opacity="0.92"/>
+      <rect x="-70" y="30" width="70" height="6.5" fill="url(#shimmer)" clip-path="url(#{clip_id})">
         <animate attributeName="x" values="-70;390" dur="3.6s" begin="{i * 0.25:.2f}s" repeatCount="indefinite"/>
       </rect>
     </g>"""
@@ -1333,6 +1466,10 @@ def render_org_ledger_markdown(stats: dict) -> str:
             )
         lines.append("\n</details>\n")
 
+    lines.append("")
+    lines.append(
+        "> **Upstream Impact:** Upstream `LineageOS/android_packages_apps_Settings` (`lineage-24.0`) and `asteroids` tree commits have also been synced/cherry-picked into 20+ downstream ROM organizations (`crdroidandroid`, `Evolution-X`, `PixelOS-AOSP`, `DerpFest-AOSP`, `BlissRoms`, `RisingOS-Revived`, `Project-Matrixx-Revived`, etc.)."
+    )
     return "\n".join(lines).rstrip()
 
 

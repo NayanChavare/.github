@@ -30,22 +30,26 @@
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced via GitHub GraphQL multi-branch scan (`2026-12-14 13:43 UTC`).  
-> **Total Commits:** `1,097` (`655` in organizations + `442` personal/private) · **Live All-Branch Org Commits:** `649` across `75` repositories in `6` organizations.
+> Auto-synced via GitHub GraphQL multi-branch scan (`2026-12-14 13:54 UTC`).  
+> **Total Commits:** `1,097` (`655` in organizations + `442` personal/private) · **Live All-Branch Org Commits:** `759` across `90` repositories in `10` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
-| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a / 3a Pro) | `14` | `348` | `338` |
+| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a / 3a Pro) | `15` | `348` | `341` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
+| **[@pixelos-asteroids](https://github.com/pixelos-asteroids)** | PixelOS Device, Kernel & Vendor Trees | `10` | `0` | `99` |
 | **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `4` | `20` | `34` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
 | **[@The-Clover-Project](https://github.com/The-Clover-Project)** | ROM Core & Official Updates | `4` | `9` | `10` |
 | **[@Zenith-KRMU](https://github.com/Zenith-KRMU)** | University Team Projects | `1` | `7` | `5` |
+| **[@danascape-projects](https://github.com/danascape-projects)** | SM7635 Kernel & Devicetree Contributions | `2` | `0` | `6` |
+| **[@LineageOS](https://github.com/LineageOS)** | Upstream AOSP Settings Contribution (lineage-24.0) | `1` | `0` | `1` |
+| **[@nothing-sm7635-devs](https://github.com/nothing-sm7635-devs)** | SM7635 Kernel Devicetree | `1` | `0` | `1` |
 
 ### 🔍 Repository-by-Repository Org Commit Breakdown
 
 <details>
-<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>338</code> live unique commits across <b>14</b> repositories</summary>
+<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>341</code> live unique commits across <b>15</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
@@ -63,6 +67,7 @@
 | [proprietary_vendor_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/proprietary_vendor_nothing_asteroids) | `4` | `2` | `16-qpr2` (2), `17-staging` (1) |
 | [packages_apps_ParanoidGlyph](https://github.com/TheCloverProject-Asteroids/packages_apps_ParanoidGlyph) | `1` | `1` | `17` (1) |
 | [TheCloverProject.com](https://github.com/TheCloverProject-Asteroids/TheCloverProject.com) | `0` | `1` | `main` (1) |
+| *(1 private repo)* 🔒 | `0` | `3` | `private` |
 
 </details>
 
@@ -124,6 +129,24 @@
 </details>
 
 <details>
+<summary><b>@pixelos-asteroids</b> — <code>0</code> contribution commits / <code>99</code> live unique commits across <b>10</b> repositories</summary>
+
+| Repository | Contribution Commits | Live Branch Commits | Active Branches |
+| :--- | :---: | :---: | :--- |
+| [android_device_nothing_asteroids](https://github.com/pixelos-asteroids/android_device_nothing_asteroids) | `0` | `50` | `seventeen` (44), `seventeen-staging` (4), `sixteen-qpr2` (4), `sixteen-qpr1` (2) |
+| [android_manifest](https://github.com/pixelos-asteroids/android_manifest) | `0` | `17` | `seventeen` (15), `sixteen-qpr2` (9), `sixteen-qpr1` (7) |
+| [.github](https://github.com/pixelos-asteroids/.github) | `0` | `7` | `main` (7) |
+| [android_kernel_nothing_sm7635-modules](https://github.com/pixelos-asteroids/android_kernel_nothing_sm7635-modules) | `0` | `6` | `seventeen` (5), `seventeen-old` (1) |
+| [android_hardware_nothing](https://github.com/pixelos-asteroids/android_hardware_nothing) | `0` | `5` | `seventeen` (5) |
+| [android_kernel_nothing_sm7635](https://github.com/pixelos-asteroids/android_kernel_nothing_sm7635) | `0` | `5` | `seventeen` (5), `ntcam-port` (2), `seventeen-old` (2), `sixteen-qpr2` (2) |
+| [hardware_dolby](https://github.com/pixelos-asteroids/hardware_dolby) | `0` | `5` | `seventeen` (4), `dolby` (1) |
+| [official_devices](https://github.com/pixelos-asteroids/official_devices) | `0` | `2` | `seventeen` (2) |
+| [android_kernel_nothing_sm7635-devicetrees](https://github.com/pixelos-asteroids/android_kernel_nothing_sm7635-devicetrees) | `0` | `1` | `seventeen` (1) |
+| [proprietary_vendor_nothing_asteroids](https://github.com/pixelos-asteroids/proprietary_vendor_nothing_asteroids) | `0` | `1` | `seventeen-staging` (1) |
+
+</details>
+
+<details>
 <summary><b>@fruity-aospa</b> — <code>20</code> contribution commits / <code>34</code> live unique commits across <b>4</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
@@ -166,6 +189,37 @@
 | [Facial_Recognition](https://github.com/Zenith-KRMU/Facial_Recognition) | `7` | `5` | `main` (5) |
 
 </details>
+
+<details>
+<summary><b>@danascape-projects</b> — <code>0</code> contribution commits / <code>6</code> live unique commits across <b>2</b> repositories</summary>
+
+| Repository | Contribution Commits | Live Branch Commits | Active Branches |
+| :--- | :---: | :---: | :--- |
+| [android_kernel_nothing_sm7635-modules](https://github.com/danascape-projects/android_kernel_nothing_sm7635-modules) | `0` | `5` | `lineage-24.0` (5) |
+| [android_kernel_nothing_sm7635-devicetrees](https://github.com/danascape-projects/android_kernel_nothing_sm7635-devicetrees) | `0` | `1` | `lineage-24.0` (1) |
+
+</details>
+
+<details>
+<summary><b>@LineageOS</b> — <code>0</code> contribution commits / <code>1</code> live unique commits across <b>1</b> repositories</summary>
+
+| Repository | Contribution Commits | Live Branch Commits | Active Branches |
+| :--- | :---: | :---: | :--- |
+| [android_packages_apps_Settings](https://github.com/LineageOS/android_packages_apps_Settings) | `0` | `1` | `lineage-24.0` (1) |
+
+</details>
+
+<details>
+<summary><b>@nothing-sm7635-devs</b> — <code>0</code> contribution commits / <code>1</code> live unique commits across <b>1</b> repositories</summary>
+
+| Repository | Contribution Commits | Live Branch Commits | Active Branches |
+| :--- | :---: | :---: | :--- |
+| [android_kernel_nothing_sm7635-devicetrees](https://github.com/nothing-sm7635-devs/android_kernel_nothing_sm7635-devicetrees) | `0` | `1` | `lineage-24.0` (1) |
+
+</details>
+
+
+> **Upstream Impact:** Upstream `LineageOS/android_packages_apps_Settings` (`lineage-24.0`) and `asteroids` tree commits have also been synced/cherry-picked into 20+ downstream ROM organizations (`crdroidandroid`, `Evolution-X`, `PixelOS-AOSP`, `DerpFest-AOSP`, `BlissRoms`, `RisingOS-Revived`, `Project-Matrixx-Revived`, etc.).
 <!-- ORG-COMMITS-END -->
 
 ---
