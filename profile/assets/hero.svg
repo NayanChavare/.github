@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" fill="none">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090c12"/>
-      <stop offset="55%" stop-color="#0e131d"/>
-      <stop offset="100%" stop-color="#12101a"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="55%" stop-color="#0d1320"/>
+      <stop offset="100%" stop-color="#130e1a"/>
     </linearGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="nameGrad" x1="34" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="60%" stop-color="#e2e8f0"/>
+      <stop offset="65%" stop-color="#f1f5f9"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
-    <linearGradient id="accentSweep" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ff2a4d" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff2a4d" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ff2a4d" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
@@ -23,86 +23,106 @@
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dotGrid" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1e293b" opacity="0.65"/>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" opacity="0.6"/>
     </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="298" rx="18"/>
+    </clipPath>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(0.85); } }
-      @keyframes glyph1 { 0%, 100% { opacity: 0.25; } 25% { opacity: 1; } 50% { opacity: 0.35; } }
-      @keyframes glyph2 { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } 75% { opacity: 0.25; } }
-      @keyframes glyph3 { 0%, 100% { opacity: 1; } 45% { opacity: 0.25; } 80% { opacity: 0.9; } }
-      @keyframes floatRing { 0%, 100% { stroke-dashoffset: 0; } 50% { stroke-dashoffset: 48; } }
-      @keyframes slideIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      @keyframes glyphPulseA { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.45; } }
+      @keyframes glyphPulseB { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
       .cursor { animation: blink 1.05s infinite; }
-      .live-dot { transform-origin: 48px 42px; animation: pulseDot 2s ease-in-out infinite; }
-      .g1 { animation: glyph1 2.8s ease-in-out infinite; }
-      .g2 { animation: glyph2 2.8s ease-in-out infinite 0.4s; }
-      .g3 { animation: glyph3 2.8s ease-in-out infinite 0.8s; }
-      .ring-dash { animation: floatRing 6s linear infinite; }
-      .hero-content { animation: slideIn 0.7s ease-out both; }
+      .g-a { animation: glyphPulseA 2.8s ease-in-out infinite; }
+      .g-b { animation: glyphPulseB 2.8s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="898" height="248" rx="16" fill="url(#bgGrad)" stroke="#1f2937" stroke-width="1.5"/>
-  <rect x="1" y="1" width="898" height="248" rx="16" fill="url(#dotGrid)"/>
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="898" height="298" rx="18" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="898" height="298" rx="18" fill="url(#dotGrid)"/>
 
-  <circle cx="775" cy="115" r="130" fill="url(#redGlow)">
-    <animate attributeName="r" values="120;145;120" dur="5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="170" cy="60" r="110" fill="url(#cyanGlow)">
-    <animate attributeName="r" values="100;125;100" dur="6s" repeatCount="indefinite"/>
-  </circle>
+    <circle cx="745" cy="145" r="145" fill="url(#redGlow)">
+      <animate attributeName="r" values="135;160;135" dur="5.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="70" r="120" fill="url(#cyanGlow)">
+      <animate attributeName="r" values="110;135;110" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
 
-  <rect x="-200" y="1" width="240" height="2.2" rx="1" fill="url(#accentSweep)">
-    <animate attributeName="x" values="-240;900" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
+    <rect x="-260" y="1" width="260" height="2.5" fill="url(#beamGrad)">
+      <animate attributeName="x" values="-260;920" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="1" y="1" width="898" height="298" rx="18" stroke="#1e293b" stroke-width="1.5"/>
 
-  <g class="hero-content">
-    <rect x="34" y="28" width="420" height="28" rx="14" fill="#131924" stroke="#263142" stroke-width="1"/>
-    <circle cx="48" cy="42" r="4.5" fill="#ff2a4d" class="live-dot"/>
-    <text x="61" y="46" class="mono" font-size="11" fill="#e2e8f0" letter-spacing="0.8">OFFICIAL MAINTAINER • @THE-CLOVER-PROJECT • ASTEROIDS</text>
+  <g>
+    <rect x="34" y="28" width="428" height="28" rx="14" fill="#111826" stroke="#253247"/>
+    <circle cx="50" cy="42" r="4.5" fill="#ff2a4d">
+      <animate attributeName="r" values="4;5.6;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="64" y="46" class="mono" font-size="11" font-weight="600" fill="#e2e8f0" letter-spacing="0.7">OFFICIAL MAINTAINER • @THE-CLOVER-PROJECT</text>
 
-    <text x="34" y="100" class="sans" font-size="35" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.5">Nayan Yogesh Chavare</text>
+    <text x="34" y="102" class="sans" font-size="37" font-weight="800" fill="url(#nameGrad)" letter-spacing="-0.6">Nayan Yogesh Chavare</text>
 
-    <rect x="34" y="116" width="535" height="32" rx="8" fill="#0c111a" stroke="#1e293b"/>
-    <text x="48" y="136" class="mono" font-size="12.5" fill="#34d399">$</text>
-    <text x="62" y="136" class="mono" font-size="12.5" fill="#94a3b8">lunch clover_asteroids-userdebug &amp;&amp; mka bacon</text>
-    <rect x="388" y="125" width="7.5" height="14" rx="1" fill="#38bdf8" class="cursor"/>
+    <text x="34" y="130" class="sans" font-size="13.8" font-weight="500" fill="#cbd5e1">AOSP ROM &amp; Kernel Engineer · Nothing Phone (3a) / (3a) Pro · Kotlin Apps</text>
 
-    <text x="34" y="172" class="sans" font-size="13.5" fill="#94a3b8">AOSP ROM &amp; Device Tree Maintainer • Linux Kernel (SM7635) • Kotlin &amp; Systems Dev</text>
+    <!-- Terminal Bar with inline tspan cursor (never overlaps text on any font) -->
+    <rect x="34" y="148" width="538" height="34" rx="9" fill="#0b1019" stroke="#1f2c3f"/>
+    <text x="48" y="169" class="mono" font-size="12.5">
+      <tspan fill="#34d399" font-weight="700">$ </tspan><tspan fill="#e2e8f0">lunch clover_asteroids-userdebug &amp;&amp; mka bacon</tspan><tspan fill="#38bdf8" class="cursor"> ▊</tspan>
+    </text>
 
-    <g transform="translate(34, 192)">
-      <rect x="0" y="0" width="136" height="30" rx="8" fill="#141923" stroke="#ff2a4d" stroke-opacity="0.45"/>
-      <text x="12" y="19" class="mono" font-size="11.5" font-weight="700" fill="#ff6b81">1,092</text>
-      <text x="58" y="19" class="sans" font-size="11" fill="#cbd5e1">Commits</text>
+    <g transform="translate(34, 200)">
+      <rect x="0" y="0" width="127" height="72" rx="11" fill="#0d1421" stroke="#233044"/>
+      <rect x="0" y="0" width="127" height="3" rx="1.5" fill="#ff2a4d"/>
+      <text x="14" y="34" class="sans" font-size="22" font-weight="800" fill="#ffffff">1,095</text>
+      <text x="14" y="54" class="mono" font-size="9.5" fill="#94a3b8">TOTAL COMMITS</text>
 
-      <rect x="146" y="0" width="152" height="30" rx="8" fill="#141923" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <text x="158" y="19" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">655</text>
-      <text x="196" y="19" class="sans" font-size="11" fill="#cbd5e1">Org Commits</text>
+      <rect x="137" y="0" width="127" height="72" rx="11" fill="#0d1421" stroke="#233044"/>
+      <rect x="137" y="0" width="127" height="3" rx="1.5" fill="#38bdf8"/>
+      <text x="151" y="34" class="sans" font-size="22" font-weight="800" fill="#38bdf8">655</text>
+      <text x="151" y="54" class="mono" font-size="9.5" fill="#94a3b8">ORG COMMITS</text>
 
-      <rect x="308" y="0" width="120" height="30" rx="8" fill="#141923" stroke="#34d399" stroke-opacity="0.45"/>
-      <text x="320" y="19" class="mono" font-size="11.5" font-weight="700" fill="#34d399">6</text>
-      <text x="338" y="19" class="sans" font-size="11" fill="#cbd5e1">GitHub Orgs</text>
+      <rect x="274" y="0" width="127" height="72" rx="11" fill="#0d1421" stroke="#233044"/>
+      <rect x="274" y="0" width="127" height="3" rx="1.5" fill="#34d399"/>
+      <text x="288" y="34" class="sans" font-size="22" font-weight="800" fill="#34d399">6</text>
+      <text x="288" y="54" class="mono" font-size="9.5" fill="#94a3b8">GITHUB ORGS</text>
 
-      <rect x="438" y="0" width="126" height="30" rx="8" fill="#141923" stroke="#a78bfa" stroke-opacity="0.45"/>
-      <text x="450" y="19" class="mono" font-size="11.5" font-weight="700" fill="#a78bfa">91</text>
-      <text x="476" y="19" class="sans" font-size="11" fill="#cbd5e1">Repos</text>
+      <rect x="411" y="0" width="127" height="72" rx="11" fill="#0d1421" stroke="#233044"/>
+      <rect x="411" y="0" width="127" height="3" rx="1.5" fill="#a78bfa"/>
+      <text x="425" y="34" class="sans" font-size="22" font-weight="800" fill="#a78bfa">92</text>
+      <text x="425" y="54" class="mono" font-size="9.5" fill="#94a3b8">CONTRIBUTED REPOS</text>
     </g>
   </g>
 
-  <g transform="translate(755, 118)">
-    <circle cx="0" cy="0" r="76" stroke="#1f2937" stroke-width="2" fill="none"/>
-    <circle cx="0" cy="0" r="76" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="36 20 12 20" stroke-linecap="round" fill="none" class="ring-dash" opacity="0.75"/>
-    <circle cx="0" cy="0" r="54" stroke="#273244" stroke-width="1.5" fill="#0b0f17"/>
-    <path d="M -34 -24 A 42 42 0 0 1 34 -24" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" fill="none" class="g1"/>
-    <path d="M 38 14 A 42 42 0 0 1 -6 41" stroke="#ff2a4d" stroke-width="5" stroke-linecap="round" fill="none" class="g2"/>
-    <path d="M -38 12 A 42 42 0 0 1 -36 -10" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" fill="none" class="g3"/>
-    <circle cx="0" cy="0" r="19" fill="#131a26" stroke="#334155" stroke-width="1.5"/>
-    <circle cx="0" cy="0" r="6" fill="#ff2a4d" class="g2"/>
-    <line x1="-18" y1="62" x2="18" y2="62" stroke="#f8fafc" stroke-width="4" stroke-linecap="round" class="g1"/>
-    <text x="0" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">ASTEROIDS • SM7635</text>
+  <g transform="translate(598, 28)">
+    <rect x="0" y="0" width="268" height="244" rx="14" fill="#0a0f18" stroke="#1f2b3d"/>
+    <text x="18" y="24" class="mono" font-size="10" fill="#64748b" letter-spacing="1.2">DEVICE • ASTEROIDS</text>
+    <circle cx="246" cy="20" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <g transform="translate(134, 122)">
+      <circle cx="0" cy="0" r="70" stroke="#1e293b" stroke-width="1.5"/>
+      <g>
+        <circle cx="0" cy="0" r="70" stroke="#38bdf8" stroke-width="2.4" stroke-dasharray="32 18 10 18" stroke-linecap="round" opacity="0.85"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="0" cy="0" r="50" fill="#070b12" stroke="#243145" stroke-width="1.5"/>
+      <path d="M -31 -22 A 38 38 0 0 1 31 -22" stroke="#f8fafc" stroke-width="5" stroke-linecap="round" class="g-a"/>
+      <path d="M 35 12 A 38 38 0 0 1 -6 37" stroke="#ff2a4d" stroke-width="5" stroke-linecap="round" class="g-b"/>
+      <path d="M -35 11 A 38 38 0 0 1 -33 -9" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" class="g-a"/>
+      <circle cx="0" cy="0" r="17" fill="#111826" stroke="#334155" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="5.5" fill="#ff2a4d">
+        <animate attributeName="r" values="5;7;5" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <line x1="-18" y1="56" x2="18" y2="56" stroke="#f8fafc" stroke-width="3.8" stroke-linecap="round" class="g-b"/>
+    </g>
+
+    <text x="134" y="226" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#94a3b8" letter-spacing="1.2">NOTHING (3a) • SM7635</text>
   </g>
 </svg>

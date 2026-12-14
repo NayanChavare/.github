@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <linearGradient id="bentoBg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080c13"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="208" rx="16" fill="url(#bentoBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="32" class="sans" font-size="15" font-weight="700" fill="#f8fafc" letter-spacing="0.4">ENGINEERING FOCUS &amp; STACK</text>
+  <text x="874" y="32" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">AOSP · KERNEL · APPS · CLOUD</text>
+
+  <g transform="translate(26, 48)">
+    <rect x="0" y="0" width="270" height="142" rx="12" fill="#0c121e" stroke="#1f2d42"/>
+    <rect x="0" y="0" width="270" height="3" rx="1.5" fill="#ff2a4d"/>
+    <circle cx="20" cy="24" r="4.5" fill="#ff2a4d">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="28" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">AOSP &amp; Device Bringup</text>
+    <text x="16" y="52" class="sans" font-size="11.5" fill="#cbd5e1">Official Clover Project &amp; AOSPA trees</text>
+    <text x="16" y="70" class="sans" font-size="11.5" fill="#94a3b8">Glyph Interface, AssistKey, Pocket Mode</text>
+    <text x="16" y="88" class="sans" font-size="11.5" fill="#94a3b8">Dolby Atmos &amp; Nothing Camera HALs</text>
+    <g transform="translate(16, 105)">
+      <rect x="0" y="0" width="66" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="33" y="15" text-anchor="middle" class="mono" font-size="10" fill="#fda4af">Android 17</text>
+      <rect x="74" y="0" width="48" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="98" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">AOSP</text>
+      <rect x="130" y="0" width="48" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="154" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">HALs</text>
+      <rect x="186" y="0" width="54" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="213" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">SELinux</text>
+    </g>
+  </g>
+
+  <g transform="translate(315, 48)">
+    <rect x="0" y="0" width="270" height="142" rx="12" fill="#0c121e" stroke="#1f2d42"/>
+    <rect x="0" y="0" width="270" height="3" rx="1.5" fill="#38bdf8"/>
+    <circle cx="20" cy="24" r="4.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="28" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Kernel &amp; Systems (SM7635)</text>
+    <text x="16" y="52" class="sans" font-size="11.5" fill="#cbd5e1">Linux 6.1 / 6.6 Kernel &amp; Kleaf Builds</text>
+    <text x="16" y="70" class="sans" font-size="11.5" fill="#94a3b8">Out-of-tree Techpack Modules &amp; DTS</text>
+    <text x="16" y="88" class="sans" font-size="11.5" fill="#94a3b8">Proprietary Vendor &amp; Audio/Display</text>
+    <g transform="translate(16, 105)">
+      <rect x="0" y="0" width="32" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="16" y="15" text-anchor="middle" class="mono" font-size="10" fill="#7dd3fc">C</text>
+      <rect x="38" y="0" width="38" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="57" y="15" text-anchor="middle" class="mono" font-size="10" fill="#7dd3fc">C++</text>
+      <rect x="82" y="0" width="44" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="104" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">DTS</text>
+      <rect x="132" y="0" width="52" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="158" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">Shell</text>
+      <rect x="190" y="0" width="48" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="214" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">Make</text>
+    </g>
+  </g>
+
+  <g transform="translate(604, 48)">
+    <rect x="0" y="0" width="270" height="142" rx="12" fill="#0c121e" stroke="#1f2d42"/>
+    <rect x="0" y="0" width="270" height="3" rx="1.5" fill="#34d399"/>
+    <circle cx="20" cy="24" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.45;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="28" class="sans" font-size="13.5" font-weight="700" fill="#ffffff">Apps, Cloud &amp; Automation</text>
+    <text x="16" y="52" class="sans" font-size="11.5" fill="#cbd5e1">PrismTube &amp; BitChord Media Clients</text>
+    <text x="16" y="70" class="sans" font-size="11.5" fill="#94a3b8">crave_aosp_builder CI + OTA Releases</text>
+    <text x="16" y="88" class="sans" font-size="11.5" fill="#94a3b8">Python Tooling, AWS &amp; Azure Cloud</text>
+    <g transform="translate(16, 105)">
+      <rect x="0" y="0" width="54" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="27" y="15" text-anchor="middle" class="mono" font-size="10" fill="#6ee7b7">Kotlin</text>
+      <rect x="60" y="0" width="44" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="82" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">Java</text>
+      <rect x="110" y="0" width="54" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="137" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">Python</text>
+      <rect x="170" y="0" width="36" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="188" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">AWS</text>
+      <rect x="212" y="0" width="34" height="22" rx="6" fill="#171f2e" stroke="#2c3b52"/>
+      <text x="229" y="15" text-anchor="middle" class="mono" font-size="10" fill="#e2e8f0">C#</text>
+    </g>
+  </g>
+</svg>

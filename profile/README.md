@@ -1,52 +1,51 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Nayan Yogesh Chavare — Asteroids Maintainer" width="100%" />
+<img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/hero.svg" alt="Nayan Yogesh Chavare — Asteroids Maintainer" width="100%" />
+
+<p align="center">
+  <a href="mailto:nayanjinal23@gmail.com"><img src="https://img.shields.io/badge/Email-nayanjinal23%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/NayanChavare"><img src="https://img.shields.io/badge/GitHub-NayanChavare-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/The-Clover-Project"><img src="https://img.shields.io/badge/Clover_Project-Maintainer-2ea44f?style=flat-square&logo=android&logoColor=white" alt="Clover Project" /></a>
+  <a href="https://github.com/TheCloverProject-Asteroids"><img src="https://img.shields.io/badge/Asteroids-SM7635-ff2a4d?style=flat-square&logo=android&logoColor=white" alt="Asteroids SM7635" /></a>
+  <a href="https://git-wrapped.com"><img src="https://img.shields.io/badge/Git_Wrapped-2026-a78bfa?style=flat-square&logo=github&logoColor=white" alt="Git Wrapped" /></a>
+  <a href="https://github.com/NayanChavare"><img src="https://komarev.com/ghpvc/?username=NayanChavare&style=flat-square&color=0e75b6&label=VIEWS" alt="Profile Views" /></a>
+</p>
+
+<img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/about-bento.svg" alt="Engineering Focus and Stack" width="100%" />
 
 <br />
 
-[![Email](https://img.shields.io/badge/Email-nayanjinal23%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nayanjinal23@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-NayanChavare-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NayanChavare)
-[![The Clover Project](https://img.shields.io/badge/The%20Clover%20Project-Maintainer-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/The-Clover-Project)
-[![Asteroids Trees](https://img.shields.io/badge/Nothing%20Phone%203a-Asteroids%20SM7635-ff2a4d?style=for-the-badge&logo=android&logoColor=white)](https://github.com/TheCloverProject-Asteroids)
-[![Profile Views](https://komarev.com/ghpvc/?username=NayanChavare&style=for-the-badge&color=0e75b6&label=VIEWS)](https://github.com/NayanChavare)
+<img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/wrapped-2026.svg" alt="Year in Code — Git Wrapped Highlights" width="100%" />
 
 </div>
-
----
-
-## ⚡ About Me
-
-- 📱 **Official Maintainer** for **Nothing Phone (3a) / (3a) Pro (`asteroids` / `SM7635`)** at **[@The-Clover-Project](https://github.com/The-Clover-Project)** & **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)**
-- 🔧 **AOSP & Kernel Engineering:** Device trees, `android_hardware_nothing` (Glyph Interface, AssistKey, Pocket Mode), `SM7635` kernel modules & devicetrees, Dolby Atmos integration, and AOSPA bringup (**[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)**)
-- 🎵 **App & Tooling Builder:** Author of **PrismTube** & **BitChord** (modern frosted-glass YouTube/Music clients) and **crave_aosp_builder** (CI/CD AOSP ROM builder & OTA releaser)
 
 ---
 
 ## 🏢 Organization Commits & Ecosystem Impact
 
 <div align="center">
-  <img src="./assets/org-commits.svg" alt="Organization Commits and Ecosystem Impact" width="100%" />
+  <img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/org-commits.svg" alt="Organization Commits and Ecosystem Impact" width="100%" />
 </div>
 
 <br />
 
 <!-- ORG-COMMITS-START -->
-> Auto-synced from GitHub GraphQL + multi-branch org scan (`2026-12-14 02:50 UTC`).  
-> **Total Commits:** `1,092` (`655` in organizations + `437` personal/private) • **Live Branch Commits Across Orgs:** `649` across `75` repositories in `6` organizations.
+> Auto-synced via GitHub GraphQL multi-branch scan (`2026-12-14 13:30 UTC`).  
+> **Total Commits:** `1,095` (`655` in organizations + `440` personal/private) · **Live All-Branch Org Commits:** `652` across `76` repositories in `6` organizations.
 
 | Organization | Focus / Role | Repos | Default-Branch Commits | Live All-Branch Commits |
 | :--- | :--- | :---: | :---: | :---: |
-| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a/3a Pro) | `14` | `348` | `338` |
+| **[@TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Maintainer (Nothing Phone 3a / 3a Pro) | `15` | `348` | `341` |
 | **[@Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA) Bringup | `49` | `244` | `235` |
 | **[@fruity-aospa](https://github.com/fruity-aospa)** | Shared HAL & Device Engineering | `4` | `20` | `34` |
 | **[@TheCloverProject-Devices](https://github.com/TheCloverProject-Devices)** | Official Clover Device Trees | `3` | `27` | `27` |
 | **[@The-Clover-Project](https://github.com/The-Clover-Project)** | ROM Core & Official Updates | `4` | `9` | `10` |
 | **[@Zenith-KRMU](https://github.com/Zenith-KRMU)** | University Team Projects | `1` | `7` | `5` |
 
-### 🔍 Complete Repository-by-Repository Org Commit Breakdown
+### 🔍 Repository-by-Repository Org Commit Breakdown
 
 <details>
-<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>338</code> live unique commits across <b>14</b> repositories</summary>
+<summary><b>@TheCloverProject-Asteroids</b> — <code>348</code> contribution commits / <code>341</code> live unique commits across <b>15</b> repositories</summary>
 
 | Repository | Contribution Commits | Live Branch Commits | Active Branches |
 | :--- | :---: | :---: | :--- |
@@ -64,6 +63,7 @@
 | [proprietary_vendor_nothing_asteroids](https://github.com/TheCloverProject-Asteroids/proprietary_vendor_nothing_asteroids) | `4` | `2` | `16-qpr2` (2), `17-staging` (1) |
 | [packages_apps_ParanoidGlyph](https://github.com/TheCloverProject-Asteroids/packages_apps_ParanoidGlyph) | `1` | `1` | `17` (1) |
 | [TheCloverProject.com](https://github.com/TheCloverProject-Asteroids/TheCloverProject.com) | `0` | `1` | `main` (1) |
+| *(1 private repo)* 🔒 | `0` | `3` | `private` |
 
 </details>
 
@@ -174,48 +174,23 @@
 ## 📈 Contribution Activity, Streaks & Heatmap
 
 <div align="center">
-  <img src="./assets/activity-dashboard.svg" alt="Activity Velocity, Streaks and 52-Week Heatmap" width="100%" />
+  <img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/activity-dashboard.svg" alt="Activity Velocity, Streaks and 52-Week Heatmap" width="100%" />
 </div>
 
 ---
 
-## 🚀 Featured Work
+## 🚀 Featured Projects & Organizations
 
-| Project / Organization | Description | Stack |
+| Project / Organization | What It Does | Stack |
 | :--- | :--- | :--- |
-| **[TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Clover Project & PixelOS device, kernel (`6.1`/`6.6`), vendor, camera, and Dolby trees for `asteroids` | `C` `C++` `Kotlin` `Shell` |
+| **[TheCloverProject-Asteroids](https://github.com/TheCloverProject-Asteroids)** | Official Clover Project & PixelOS device, kernel (`6.1`/`6.6`), vendor, camera, and Dolby trees for Nothing Phone (3a) / (3a) Pro | `C` `C++` `Kotlin` `Shell` |
 | **[Asteroids-AOSPA](https://github.com/Asteroids-AOSPA)** | Paranoid Android (AOSPA `calcite`) bringup, Qualcomm HALs, devicetrees, and vendor integration for `SM7635` | `C` `C++` `Makefile` `DTS` |
-| **[BitChord](https://github.com/NayanChavare/BitChord)** | Modern YouTube music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
+| **[BitChord](https://github.com/NayanChavare/BitChord)** | Modern YouTube Music client with clean Apple Music-inspired aesthetics | `Kotlin` `Android` |
 | **[PrismTube](https://github.com/NayanChavare/PrismTube)** | Aesthetic YouTube & Music client with frosted-glass UI, ad-free playback, PiP, and background audio | `Kotlin` `Android` |
-| **[crave_aosp_builder](https://github.com/NayanChavare/crave_aosp_builder)** | Automated AOSP ROM builds on GitHub Actions with automatic GitHub Release + OTA publishing | `Shell` `GitHub Actions` |
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-**Systems, AOSP & Languages**  
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Kernel-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Android](https://img.shields.io/badge/AOSP-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
-**Cloud, Scripting & Tooling**  
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
+| **[crave_aosp_builder](https://github.com/NayanChavare/crave_aosp_builder)** | Automated AOSP ROM builds via GitHub Actions with automatic GitHub Release + OTA publishing | `Shell` `GitHub Actions` |
 
 ---
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Built for Asteroids — AOSP & Open Source" width="100%" />
+  <img src="https://raw.githubusercontent.com/NayanChavare/.github/main/profile/assets/footer.svg" alt="Built for Asteroids — AOSP & Open Source" width="100%" />
 </div>
