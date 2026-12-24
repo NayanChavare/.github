@@ -21,7 +21,7 @@
   <circle cx="688" cy="30" r="4" fill="#34d399">
     <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="872" y="34" text-anchor="end" class="mono" font-size="10.2" fill="#94a3b8">SYNCED 2026-12-23 18:21 UTC</text>
+  <text x="872" y="34" text-anchor="end" class="mono" font-size="10.2" fill="#94a3b8">SYNCED 2026-12-24 03:55 UTC</text>
 
   <g transform="translate(28, 52)">
     <rect x="0" y="0" width="202" height="76" rx="12" fill="#0d1421" stroke="#1f2d42"/>
